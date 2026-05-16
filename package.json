@@ -1,0 +1,22 @@
+{
+  "name": "dishswipe",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "ios:dev": "tauri ios dev",
+    "ios:build": "tauri ios build",
+    "android:dev": "tauri android dev",
+    "preview": "npx serve src"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-haptics": "^2",
+    "@tauri-apps/plugin-notification": "^2"
+  }
+}
